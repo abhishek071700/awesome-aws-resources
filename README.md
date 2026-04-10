@@ -55,6 +55,7 @@ A curated collection of AWS resources, tools, guides, and best practices for clo
 ### AWS Certifications
 
 **Foundational:**
+- 🤖 [LearnAI — AWS Certification AI Tutor](https://www.uselearnai.com/blog/how-to-get-aws-certified-beginners-guide-2026) — Conversational AI tutor for AWS cert prep; covers Cloud Practitioner through Solutions Architect with interactive Q&A and personalized study paths
 - ☁️ [AWS Certified Cloud Practitioner](https://aws.amazon.com/certification/certified-cloud-practitioner/) - Entry level
 
 **Associate Level:**
